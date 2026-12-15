@@ -22,7 +22,7 @@ export const initialStalls: VendorStall[] = [
     established: '۱۳۸۵',
     rating: 4.7,
     totalDeals: 980,
-    panoramicImage: '/__l5e/assets-v1/223c68d9-64db-4c3c-a572-34b853d2ec54/prototype-commerce.jpg',
+    panoramicImage: '/__l5e/assets-v1/37676bb5-fabf-42e6-97a0-a98cdbd1de16/prototype-workplace.jpg',
     badge: 'verified',
     phone: '09123334455',
     description: 'تخصص در انواع تیرآهن‌های ساختمانی و صنعتی با ارسال سریع به سراسر کشور.'
@@ -35,7 +35,7 @@ export const initialStalls: VendorStall[] = [
     established: '۱۳۸۸',
     rating: 4.8,
     totalDeals: 1150,
-    panoramicImage: '/__l5e/assets-v1/68ceadfc-b580-4f18-8679-0088dddd218c/prototype-travel.jpg',
+    panoramicImage: '/__l5e/assets-v1/37676bb5-fabf-42e6-97a0-a98cdbd1de16/prototype-workplace.jpg',
     badge: 'gold',
     phone: '09125556677',
     description: 'بورس انواع ورق سیاه، روغنی و گالوانیزه با قیمت‌های رقابتی و صدور فاکتور رسمی.'
@@ -84,7 +84,7 @@ export const initialInventory: InventoryItem[] = [
     inStock: true,
     minOrderTons: 5,
     updatedAt: 'نیم ساعت پیش',
-    image: '/__l5e/assets-v1/223c68d9-64db-4c3c-a572-34b853d2ec54/prototype-commerce.jpg',
+    image: '/__l5e/assets-v1/37676bb5-fabf-42e6-97a0-a98cdbd1de16/prototype-workplace.jpg',
     description: 'تیرآهن بال نیم‌موازی IPE سایز ۱۶ مناسب برای اسکلت‌های فلزی سنگین، همراه با سرتیفیکیت اصل کارخانه.'
   },
   {
@@ -106,7 +106,7 @@ export const initialInventory: InventoryItem[] = [
     inStock: true,
     minOrderTons: 1,
     updatedAt: '۱ ساعت پیش',
-    image: '/__l5e/assets-v1/68ceadfc-b580-4f18-8679-0088dddd218c/prototype-travel.jpg',
+    image: '/__l5e/assets-v1/37676bb5-fabf-42e6-97a0-a98cdbd1de16/prototype-workplace.jpg',
     description: 'ورق سیاه استاندارد St37 مناسب برش‌کاری، ساخت مخازن و پروفیل‌سازی با تلورانس ابعادی بسیار دقیق.'
   },
   {
@@ -149,7 +149,7 @@ export const initialInventory: InventoryItem[] = [
     inStock: true,
     minOrderTons: 4,
     updatedAt: '۳ ساعت پیش',
-    image: '/__l5e/assets-v1/223c68d9-64db-4c3c-a572-34b853d2ec54/prototype-commerce.jpg',
+    image: '/__l5e/assets-v1/37676bb5-fabf-42e6-97a0-a98cdbd1de16/prototype-workplace.jpg',
     description: 'تیرآهن ۱۴ استاندارد ملی ایران، وزن استاندارد اشتال با تضمین سلامت بار در مبدا.'
   },
   {
@@ -170,7 +170,7 @@ export const initialInventory: InventoryItem[] = [
     inStock: true,
     minOrderTons: 1.5,
     updatedAt: '۴ ساعت پیش',
-    image: '/__l5e/assets-v1/68ceadfc-b580-4f18-8679-0088dddd218c/prototype-travel.jpg',
+    image: '/__l5e/assets-v1/37676bb5-fabf-42e6-97a0-a98cdbd1de16/prototype-workplace.jpg',
     description: 'پروفیل ساختمانی درجه یک با جوش‌پذیری عالی و ضخامت یکنواخت در تمام طول شاخه.'
   }
 ];
